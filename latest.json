@@ -2,5 +2,6 @@
   "version": "1.0.0",
   "versionCode": 1,
   "apkUrl": "https://github.com/StilllifeStudio/meanwhile-releases/releases/download/v1.0.0/meanwhile-1.0.0.apk",
+  "sha256": "d830c98134a4550da171cfe495b80788a265147b28a06eea9e8014893a108a91",
   "notes": "Initial release."
 }
